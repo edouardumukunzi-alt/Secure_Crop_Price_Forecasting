@@ -1,0 +1,39 @@
+{
+  "trained_at": "2026-12-19 20:05:26",
+  "dataset": "KABOKU_MARKET_PRICE_TRAINING_EDITED.csv",
+  "usable_rows": 124,
+  "rejected_security_rows": 8,
+  "train_rows": 99,
+  "test_rows": 25,
+  "mae": 17.47,
+  "rmse": 19.95,
+  "mape": 3.45,
+  "r2": 0.581,
+  "interval_error_q90": 29.83,
+  "top_features": [
+    [
+      "current_price_rwf_kg",
+      0.974871982948619
+    ],
+    [
+      "transport_cost_rwf_ton",
+      0.004566566847153736
+    ],
+    [
+      "previous_price_rwf_kg",
+      0.004483339439633523
+    ],
+    [
+      "iot_packet_loss_pct",
+      0.0033955582256692952
+    ],
+    [
+      "fuel_price_index",
+      0.003025453326085671
+    ],
+    [
+      "land_size",
+      0.001844194086025044
+    ]
+  ]
+}

@@ -1,0 +1,23 @@
+﻿season,year,land_size,rainfall,temperature,seed_rate_kg_ha,industrial_phosphorus_kg_ha,manure_kg_ha,actual_yield,district,cooperative_name
+Season A,2015,3.00,800.0,19.0,25.0,30.0,200.0,15.00,Nyagatare,KABOKU Cooperative
+Season B,2015,2.70,520.0,22.0,20.0,18.0,450.0,6.32,Nyagatare,KABOKU Cooperative
+Season A,2016,3.20,840.0,19.5,25.0,32.0,700.0,14.82,Nyagatare,KABOKU Cooperative
+Season B,2016,2.90,430.0,22.4,18.0,15.0,500.0,5.25,Nyagatare,KABOKU Cooperative
+Season A,2017,3.50,890.0,20.0,25.5,35.0,900.0,18.86,Nyagatare,KABOKU Cooperative
+Season B,2017,3.10,610.0,22.1,22.0,22.0,750.0,9.89,Nyagatare,KABOKU Cooperative
+Season A,2018,3.80,950.0,20.3,26.0,38.0,1200.0,23.37,Nyagatare,KABOKU Cooperative
+Season B,2018,3.30,360.0,23.0,16.0,12.0,300.0,4.22,Nyagatare,KABOKU Cooperative
+Season A,2019,4.00,980.0,20.7,26.0,40.0,1500.0,27.36,Nyagatare,KABOKU Cooperative
+Season B,2019,3.60,680.0,22.5,23.0,25.0,900.0,13.32,Nyagatare,KABOKU Cooperative
+Season A,2020,4.20,720.0,21.0,24.0,28.0,1000.0,19.19,Nyagatare,KABOKU Cooperative
+Season B,2020,3.90,320.0,23.4,15.0,10.0,250.0,4.68,Nyagatare,KABOKU Cooperative
+Season A,2021,4.50,1020.0,20.8,26.0,44.0,1800.0,32.40,Nyagatare,KABOKU Cooperative
+Season B,2021,4.10,740.0,22.0,24.0,30.0,1100.0,18.70,Nyagatare,KABOKU Cooperative
+Season A,2022,4.80,1080.0,21.1,26.5,48.0,2200.0,34.56,Nyagatare,KABOKU Cooperative
+Season B,2022,4.30,790.0,22.3,24.5,34.0,1400.0,22.10,Nyagatare,KABOKU Cooperative
+Season A,2023,5.00,1040.0,21.4,26.0,50.0,2600.0,36.00,Nyagatare,KABOKU Cooperative
+Season B,2023,4.60,560.0,23.0,20.0,20.0,600.0,11.91,Nyagatare,KABOKU Cooperative
+Season A,2024,5.20,1120.0,21.2,27.0,54.0,3000.0,37.44,Nyagatare,KABOKU Cooperative
+Season B,2024,4.90,830.0,22.1,25.0,38.0,1700.0,28.81,Nyagatare,KABOKU Cooperative
+Season A,2025,5.50,1160.0,21.5,27.0,58.0,3500.0,39.60,Nyagatare,KABOKU Cooperative
+Season B,2025,5.10,900.0,21.9,25.5,42.0,2100.0,34.99,Nyagatare,KABOKU Cooperative
